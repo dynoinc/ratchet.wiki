@@ -1,5 +1,3 @@
-# Ratchet: AI-Powered Slack Bot
-
 Ratchet is an AI-driven Slack assistant built to reduce operational toil by automating runbooks, surfacing channel health insights, and surfacing or updating developer documentation—right where your team is already collaborating.
 
 ---
