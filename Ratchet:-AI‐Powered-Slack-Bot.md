@@ -10,9 +10,6 @@ Whenever an **alert** fires in a channel, Ratchet will:
 - **Compile debugging history**: Gather related debug messages and troubleshooting steps.  
 - **Post a runbook**: Automatically post a curated runbook into the thread, so responders have context and proven remediation steps at their fingertips.
 
-<details>
-<summary>Example</summary>
-
 ```text
 *ALERT: high error rate on payment API*  
 <@ratchet> runbook for alert
@@ -21,8 +18,7 @@ Whenever an **alert** fires in a channel, Ratchet will:
 Ratchet responds with a thread reply containing:
 - Symptoms observed  
 - Past root causes  
-- Step-by-step fix procedure  
-</details>
+- Step-by-step fix procedure
 
 ---
 
@@ -31,9 +27,6 @@ At the end of each on-call rotation, Ratchet can audit a channel’s history and
 - **Actionable insights**: Identify recurring pain points and knowledge gaps.  
 - **Trend analysis**: Highlight spikes in alert noise, handoff delays, or documentation misses.  
 - **Exportable summary**: Post a concise report into the channel for your handoff notes.
-
-<details>
-<summary>Usage</summary>
 
 ```text
 @ratchet show channel report
@@ -45,7 +38,6 @@ Ratchet responds with a message like:
 > • 12 alerts fired, 8 auto-runbooks posted  
 > • 2 high-impact incidents not covered by docs  
 > • Suggested improvement: add steps for memory leak debugging in docs  
-</details>
 
 ---
 
