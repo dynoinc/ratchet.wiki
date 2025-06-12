@@ -2,7 +2,16 @@ Ratchet is an AI-driven Slack assistant built to reduce operational toil by auto
 
 ---
 
-## 🚀 Key Features
+## Getting started
+
+To get started, you simply need to add `@ratchet` bot to your public channel. 
+To remove bot you can run Slack command `/remove @ratchet`.
+
+> NOTE: It takes Ratchet some time to backfill historical messages in a new channel (like 10s of minutes mostly because of Slack rate limits), so it may not post useful runbooks immediately.
+
+### 
+
+## Key Features
 
 ### 1. Runbooks on Demand
 Whenever an **alert** fires in a channel, Ratchet will:
