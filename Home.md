@@ -64,15 +64,6 @@ Ratchet keeps your documentation at your fingertips:
   When answering question, it takes channel name, messages in the thread and the exact ask to Ratchet bot into account.
   So, you can guide the bot by explicitly saying something like `@ratchet what does documentation for X say about this?`.
 
-  By default, Ratchet will only respond by looking at documentation only when requested. If you want Ratchet to automatically
-  respond to all non-bot messages, you can enable/disable `auto reply` feature by sending following commands:
-
-  ```text
-  @ratchet enable auto doc reply
-
-  @ratchet disable auto doc reply
-  ```
-
 - **Draft PRs for Doc Updates**  
   After troubleshooting, capture new learnings and generate a draft pull request:
 
@@ -81,6 +72,3 @@ Ratchet keeps your documentation at your fingertips:
   ```
 
   Ratchet will spin up a draft PR in your docs repo with suggested additions based on the thread conversation.
-  By default it will try to figure out which document to update using semantic search. But you can also hint the bot
-  that you want an explicit doc to be updated by mentioning the path to that document (or a suffix that can be used
-  to uniquely identify the doc) in the request. Like `@ratchet update abc.md doc with this information`. 
